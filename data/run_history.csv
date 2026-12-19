@@ -93199,3 +93199,83 @@ ff20ba51-92c5-47f4-a726-3b766e8de531,BE,imbalance_price,2026-12-12T04:15:00+01:0
 ff20ba51-92c5-47f4-a726-3b766e8de531,PT,imbalance_price,2026-12-12T04:15:00+01:00,2026-12-19T04:15:00+01:00,2026-12-19T03:00:47Z,ok,926,1,,22.34
 ff20ba51-92c5-47f4-a726-3b766e8de531,ES,imbalance_price,2026-12-12T04:15:00+01:00,2026-12-19T04:15:00+01:00,2026-12-19T03:00:48Z,ok,1340,1,,24.05
 ff20ba51-92c5-47f4-a726-3b766e8de531,DE,imbalance_price,2026-12-12T04:15:00+01:00,2026-12-19T04:15:00+01:00,2026-12-19T03:00:52Z,ok,1338,1,,27.65
+6fa44eaa-b5ea-4eaf-a29e-e5fb0fc6086c,PT,actual_load,2026-12-12T04:15:00+01:00,2026-12-19T04:15:00+01:00,2026-12-19T03:11:38Z,ok,166,1,,32.22
+6fa44eaa-b5ea-4eaf-a29e-e5fb0fc6086c,DE,actual_load,2026-12-12T04:15:00+01:00,2026-12-19T04:15:00+01:00,2026-12-19T03:11:38Z,ok,665,1,,32.37
+6fa44eaa-b5ea-4eaf-a29e-e5fb0fc6086c,FR,actual_load,2026-12-12T04:15:00+01:00,2026-12-19T04:15:00+01:00,2026-12-19T03:11:38Z,ok,671,1,,32.5
+6fa44eaa-b5ea-4eaf-a29e-e5fb0fc6086c,ES,actual_load,2026-12-12T04:15:00+01:00,2026-12-19T04:15:00+01:00,2026-12-19T03:11:38Z,ok,670,1,,35.83
+6fa44eaa-b5ea-4eaf-a29e-e5fb0fc6086c,NL,actual_load,2026-12-12T04:15:00+01:00,2026-12-19T04:15:00+01:00,2026-12-19T03:11:38Z,ok,616,1,,35.98
+6fa44eaa-b5ea-4eaf-a29e-e5fb0fc6086c,BE,actual_load,2026-12-12T04:15:00+01:00,2026-12-19T04:15:00+01:00,2026-12-19T03:11:38Z,ok,670,1,,37.76
+6fa44eaa-b5ea-4eaf-a29e-e5fb0fc6086c,DK1,actual_load,2026-12-12T04:15:00+01:00,2026-12-19T04:15:00+01:00,2026-12-19T03:11:38Z,ok,126,1,,38.47
+6fa44eaa-b5ea-4eaf-a29e-e5fb0fc6086c,DK2,actual_load,2026-12-12T04:15:00+01:00,2026-12-19T04:15:00+01:00,2026-12-19T03:11:38Z,ok,126,1,,38.89
+6fa44eaa-b5ea-4eaf-a29e-e5fb0fc6086c,DK1,forecast_load,2026-12-12T04:15:00+01:00,2026-12-21T04:15:00+01:00,2026-12-19T03:12:16Z,error,0,0,599 Server Error: status code 599 for url: https://web-api.tp.entsoe.eu/api?documentType=A65&processType=A01&outBiddingZone_Domain=10YDK-1--------W&securityToken=<redacted>&periodStart=202612120300&periodEnd=202612190300,5.25
+6fa44eaa-b5ea-4eaf-a29e-e5fb0fc6086c,DK1,actual_solar_generation,2026-12-12T04:15:00+01:00,2026-12-19T04:15:00+01:00,2026-12-19T03:12:22Z,warning,0,0,No records fetched; no snapshot file was written.,33.63
+6fa44eaa-b5ea-4eaf-a29e-e5fb0fc6086c,NL,forecast_load,2026-12-12T04:15:00+01:00,2026-12-21T04:15:00+01:00,2026-12-19T03:12:14Z,ok,750,1,,57.38
+6fa44eaa-b5ea-4eaf-a29e-e5fb0fc6086c,FR,forecast_load,2026-12-12T04:15:00+01:00,2026-12-21T04:15:00+01:00,2026-12-19T03:12:11Z,ok,750,1,,61.18
+6fa44eaa-b5ea-4eaf-a29e-e5fb0fc6086c,PT,forecast_load,2026-12-12T04:15:00+01:00,2026-12-21T04:15:00+01:00,2026-12-19T03:12:10Z,ok,187,1,,62.94
+6fa44eaa-b5ea-4eaf-a29e-e5fb0fc6086c,DK2,forecast_load,2026-12-12T04:15:00+01:00,2026-12-21T04:15:00+01:00,2026-12-19T03:12:17Z,ok,186,1,,56.96
+6fa44eaa-b5ea-4eaf-a29e-e5fb0fc6086c,BE,forecast_load,2026-12-12T04:15:00+01:00,2026-12-21T04:15:00+01:00,2026-12-19T03:12:16Z,ok,846,1,,58.6
+6fa44eaa-b5ea-4eaf-a29e-e5fb0fc6086c,ES,forecast_load,2026-12-12T04:15:00+01:00,2026-12-21T04:15:00+01:00,2026-12-19T03:12:14Z,ok,846,1,,61.54
+6fa44eaa-b5ea-4eaf-a29e-e5fb0fc6086c,DE,forecast_load,2026-12-12T04:15:00+01:00,2026-12-21T04:15:00+01:00,2026-12-19T03:12:11Z,ok,750,1,,64.94
+6fa44eaa-b5ea-4eaf-a29e-e5fb0fc6086c,NL,actual_solar_generation,2026-12-12T04:15:00+01:00,2026-12-19T04:15:00+01:00,2026-12-19T03:13:12Z,ok,1338,1,,22.52
+6fa44eaa-b5ea-4eaf-a29e-e5fb0fc6086c,FR,actual_solar_generation,2026-12-12T04:15:00+01:00,2026-12-19T04:15:00+01:00,2026-12-19T03:13:13Z,ok,671,1,,22.54
+6fa44eaa-b5ea-4eaf-a29e-e5fb0fc6086c,DK2,actual_solar_generation,2026-12-12T04:15:00+01:00,2026-12-19T04:15:00+01:00,2026-12-19T03:13:14Z,warning,0,0,No records fetched; no snapshot file was written.,22.2
+6fa44eaa-b5ea-4eaf-a29e-e5fb0fc6086c,BE,actual_solar_generation,2026-12-12T04:15:00+01:00,2026-12-19T04:15:00+01:00,2026-12-19T03:13:15Z,ok,167,1,,22.18
+6fa44eaa-b5ea-4eaf-a29e-e5fb0fc6086c,PT,actual_solar_generation,2026-12-12T04:15:00+01:00,2026-12-19T04:15:00+01:00,2026-12-19T03:13:14Z,ok,167,1,,23.78
+6fa44eaa-b5ea-4eaf-a29e-e5fb0fc6086c,ES,actual_solar_generation,2026-12-12T04:15:00+01:00,2026-12-19T04:15:00+01:00,2026-12-19T03:13:16Z,ok,670,1,,22.35
+6fa44eaa-b5ea-4eaf-a29e-e5fb0fc6086c,DE,actual_solar_generation,2026-12-12T04:15:00+01:00,2026-12-19T04:15:00+01:00,2026-12-19T03:13:16Z,ok,667,1,,22.73
+6fa44eaa-b5ea-4eaf-a29e-e5fb0fc6086c,DK1,forecast_solar_generation,2026-12-12T04:15:00+01:00,2026-12-21T04:15:00+01:00,2026-12-19T03:12:56Z,ok,750,1,,45.04
+6fa44eaa-b5ea-4eaf-a29e-e5fb0fc6086c,DK1,actual_onshore_wind_generation,2026-12-12T04:15:00+01:00,2026-12-19T04:15:00+01:00,2026-12-19T03:13:41Z,warning,0,0,No records fetched; no snapshot file was written.,28.92
+6fa44eaa-b5ea-4eaf-a29e-e5fb0fc6086c,FR,forecast_solar_generation,2026-12-12T04:15:00+01:00,2026-12-21T04:15:00+01:00,2026-12-19T03:13:35Z,ok,750,1,,40.2
+6fa44eaa-b5ea-4eaf-a29e-e5fb0fc6086c,NL,forecast_solar_generation,2026-12-12T04:15:00+01:00,2026-12-21T04:15:00+01:00,2026-12-19T03:13:35Z,ok,655,1,,41.21
+6fa44eaa-b5ea-4eaf-a29e-e5fb0fc6086c,BE,forecast_solar_generation,2026-12-12T04:15:00+01:00,2026-12-21T04:15:00+01:00,2026-12-19T03:13:37Z,ok,750,1,,40.02
+6fa44eaa-b5ea-4eaf-a29e-e5fb0fc6086c,DK2,forecast_solar_generation,2026-12-12T04:15:00+01:00,2026-12-21T04:15:00+01:00,2026-12-19T03:13:37Z,ok,750,1,,40.69
+6fa44eaa-b5ea-4eaf-a29e-e5fb0fc6086c,ES,forecast_solar_generation,2026-12-12T04:15:00+01:00,2026-12-21T04:15:00+01:00,2026-12-19T03:13:39Z,ok,750,1,,39.59
+6fa44eaa-b5ea-4eaf-a29e-e5fb0fc6086c,PT,forecast_solar_generation,2026-12-12T04:15:00+01:00,2026-12-21T04:15:00+01:00,2026-12-19T03:13:38Z,ok,186,1,,40.47
+6fa44eaa-b5ea-4eaf-a29e-e5fb0fc6086c,DE,forecast_solar_generation,2026-12-12T04:15:00+01:00,2026-12-21T04:15:00+01:00,2026-12-19T03:13:39Z,ok,750,1,,49.58
+6fa44eaa-b5ea-4eaf-a29e-e5fb0fc6086c,FR,actual_onshore_wind_generation,2026-12-12T04:15:00+01:00,2026-12-19T04:15:00+01:00,2026-12-19T03:14:16Z,ok,671,1,,26.43
+6fa44eaa-b5ea-4eaf-a29e-e5fb0fc6086c,NL,actual_onshore_wind_generation,2026-12-12T04:15:00+01:00,2026-12-19T04:15:00+01:00,2026-12-19T03:14:16Z,ok,1338,1,,26.15
+6fa44eaa-b5ea-4eaf-a29e-e5fb0fc6086c,BE,actual_onshore_wind_generation,2026-12-12T04:15:00+01:00,2026-12-19T04:15:00+01:00,2026-12-19T03:14:18Z,ok,167,1,,26.4
+6fa44eaa-b5ea-4eaf-a29e-e5fb0fc6086c,DK2,actual_onshore_wind_generation,2026-12-12T04:15:00+01:00,2026-12-19T04:15:00+01:00,2026-12-19T03:14:18Z,warning,0,0,No records fetched; no snapshot file was written.,27.08
+6fa44eaa-b5ea-4eaf-a29e-e5fb0fc6086c,PT,actual_onshore_wind_generation,2026-12-12T04:15:00+01:00,2026-12-19T04:15:00+01:00,2026-12-19T03:14:19Z,ok,167,1,,27.23
+6fa44eaa-b5ea-4eaf-a29e-e5fb0fc6086c,ES,actual_onshore_wind_generation,2026-12-12T04:15:00+01:00,2026-12-19T04:15:00+01:00,2026-12-19T03:14:19Z,ok,670,1,,27.71
+6fa44eaa-b5ea-4eaf-a29e-e5fb0fc6086c,DE,actual_onshore_wind_generation,2026-12-12T04:15:00+01:00,2026-12-19T04:15:00+01:00,2026-12-19T03:14:29Z,ok,667,1,,29.43
+6fa44eaa-b5ea-4eaf-a29e-e5fb0fc6086c,DK1,forecast_onshore_wind_generation,2026-12-12T04:15:00+01:00,2026-12-21T04:15:00+01:00,2026-12-19T03:14:10Z,ok,750,1,,55.23
+6fa44eaa-b5ea-4eaf-a29e-e5fb0fc6086c,DK1,actual_offshore_wind_generation,2026-12-12T04:30:00+01:00,2026-12-19T04:30:00+01:00,2026-12-19T03:15:06Z,error,0,0,599 Server Error: status code 599 for url: https://web-api.tp.entsoe.eu/api?documentType=A75&processType=A16&in_Domain=10YDK-1--------W&psrType=B18&securityToken=<redacted>&periodStart=202612120400&periodEnd=202612190400,5.13
+6fa44eaa-b5ea-4eaf-a29e-e5fb0fc6086c,DK1,forecast_offshore_wind_generation,2026-12-12T04:30:00+01:00,2026-12-21T04:30:00+01:00,2026-12-19T03:15:11Z,error,0,0,599 Server Error: status code 599 for url: https://web-api.tp.entsoe.eu/api?documentType=A69&processType=A01&in_Domain=10YDK-1--------W&psrType=B18&securityToken=<redacted>&periodStart=202612120400&periodEnd=202612190400,5.15
+6fa44eaa-b5ea-4eaf-a29e-e5fb0fc6086c,NL,forecast_onshore_wind_generation,2026-12-12T04:15:00+01:00,2026-12-21T04:15:00+01:00,2026-12-19T03:14:43Z,error,0,0,599 Server Error: status code 599 for url: https://web-api.tp.entsoe.eu/api?documentType=A69&processType=A01&in_Domain=10YNL----------L&psrType=B19&securityToken=<redacted>&periodStart=202612190300&periodEnd=202612210300,35.72
+6fa44eaa-b5ea-4eaf-a29e-e5fb0fc6086c,DK1,day_ahead_price,2026-12-12T04:30:00+01:00,2026-12-21T04:30:00+01:00,2026-12-19T03:15:17Z,error,0,0,599 Server Error: status code 599 for url: https://web-api.tp.entsoe.eu/api?documentType=A44&in_Domain=10YDK-1--------W&out_Domain=10YDK-1--------W&offset=0&contract_MarketAgreement.type=A01&securityToken=<redacted>&periodStart=202612110400&periodEnd=202612200400,5.13
+6fa44eaa-b5ea-4eaf-a29e-e5fb0fc6086c,NL,actual_offshore_wind_generation,2026-12-12T04:30:00+01:00,2026-12-19T04:30:00+01:00,2026-12-19T03:15:19Z,error,0,0,599 Server Error: status code 599 for url: https://web-api.tp.entsoe.eu/api?documentType=A75&processType=A16&in_Domain=10YNL----------L&psrType=B18&securityToken=<redacted>&periodStart=202612120400&periodEnd=202612190400,5.13
+6fa44eaa-b5ea-4eaf-a29e-e5fb0fc6086c,PT,forecast_onshore_wind_generation,2026-12-12T04:15:00+01:00,2026-12-21T04:15:00+01:00,2026-12-19T03:14:47Z,error,0,0,599 Server Error: status code 599 for url: https://web-api.tp.entsoe.eu/api?documentType=A69&processType=A01&in_Domain=10YPT-REN------W&psrType=B19&securityToken=<redacted>&periodStart=202612190300&periodEnd=202612210300,38.67
+6fa44eaa-b5ea-4eaf-a29e-e5fb0fc6086c,DK2,forecast_onshore_wind_generation,2026-12-12T04:15:00+01:00,2026-12-21T04:15:00+01:00,2026-12-19T03:14:45Z,error,0,0,527 Server Error: status code 527 for url: https://web-api.tp.entsoe.eu/api?documentType=A69&processType=A01&in_Domain=10YDK-2--------M&psrType=B19&securityToken=<redacted>&periodStart=202612190300&periodEnd=202612210300,60.34
+6fa44eaa-b5ea-4eaf-a29e-e5fb0fc6086c,ES,forecast_onshore_wind_generation,2026-12-12T04:15:00+01:00,2026-12-21T04:15:00+01:00,2026-12-19T03:14:47Z,ok,750,1,,69.63
+6fa44eaa-b5ea-4eaf-a29e-e5fb0fc6086c,BE,forecast_onshore_wind_generation,2026-12-12T04:15:00+01:00,2026-12-21T04:15:00+01:00,2026-12-19T03:14:44Z,ok,186,1,,72.9
+6fa44eaa-b5ea-4eaf-a29e-e5fb0fc6086c,PT,actual_offshore_wind_generation,2026-12-12T04:30:00+01:00,2026-12-19T04:30:00+01:00,2026-12-19T03:15:25Z,ok,167,1,,36.66
+6fa44eaa-b5ea-4eaf-a29e-e5fb0fc6086c,DK1,imbalance_price,2026-12-12T04:30:00+01:00,2026-12-19T04:30:00+01:00,2026-12-19T03:15:22Z,ok,1332,1,,40.76
+6fa44eaa-b5ea-4eaf-a29e-e5fb0fc6086c,DE,forecast_onshore_wind_generation,2026-12-12T04:15:00+01:00,2026-12-21T04:15:00+01:00,2026-12-19T03:14:59Z,ok,750,1,,72.53
+6fa44eaa-b5ea-4eaf-a29e-e5fb0fc6086c,DK2,actual_offshore_wind_generation,2026-12-12T04:30:00+01:00,2026-12-19T04:30:00+01:00,2026-12-19T03:15:46Z,warning,0,0,No records fetched; no snapshot file was written.,33.82
+6fa44eaa-b5ea-4eaf-a29e-e5fb0fc6086c,BE,actual_offshore_wind_generation,2026-12-12T04:30:00+01:00,2026-12-19T04:30:00+01:00,2026-12-19T03:15:57Z,ok,166,1,,33.63
+6fa44eaa-b5ea-4eaf-a29e-e5fb0fc6086c,ES,actual_offshore_wind_generation,2026-12-12T04:30:00+01:00,2026-12-19T04:30:00+01:00,2026-12-19T03:15:57Z,ok,666,1,,35.91
+6fa44eaa-b5ea-4eaf-a29e-e5fb0fc6086c,NL,forecast_offshore_wind_generation,2026-12-12T04:30:00+01:00,2026-12-21T04:30:00+01:00,2026-12-19T03:15:24Z,ok,652,1,,71.04
+6fa44eaa-b5ea-4eaf-a29e-e5fb0fc6086c,DE,actual_offshore_wind_generation,2026-12-12T04:30:00+01:00,2026-12-19T04:30:00+01:00,2026-12-19T03:16:12Z,ok,667,1,,36.74
+6fa44eaa-b5ea-4eaf-a29e-e5fb0fc6086c,FR,forecast_onshore_wind_generation,2026-12-12T04:15:00+01:00,2026-12-21T04:15:00+01:00,2026-12-19T03:14:43Z,ok,750,1,,131.27
+6fa44eaa-b5ea-4eaf-a29e-e5fb0fc6086c,PT,forecast_offshore_wind_generation,2026-12-12T04:30:00+01:00,2026-12-21T04:30:00+01:00,2026-12-19T03:16:02Z,ok,187,1,,61.77
+6fa44eaa-b5ea-4eaf-a29e-e5fb0fc6086c,FR,actual_offshore_wind_generation,2026-12-12T04:30:00+01:00,2026-12-19T04:30:00+01:00,2026-12-19T03:16:54Z,ok,668,1,,24.96
+6fa44eaa-b5ea-4eaf-a29e-e5fb0fc6086c,ES,forecast_offshore_wind_generation,2026-12-12T04:30:00+01:00,2026-12-21T04:30:00+01:00,2026-12-19T03:16:33Z,warning,0,0,No records fetched; no snapshot file was written.,51.03
+6fa44eaa-b5ea-4eaf-a29e-e5fb0fc6086c,BE,forecast_offshore_wind_generation,2026-12-12T04:30:00+01:00,2026-12-21T04:30:00+01:00,2026-12-19T03:16:31Z,ok,187,1,,53.18
+6fa44eaa-b5ea-4eaf-a29e-e5fb0fc6086c,DK2,forecast_offshore_wind_generation,2026-12-12T04:30:00+01:00,2026-12-21T04:30:00+01:00,2026-12-19T03:16:20Z,ok,747,1,,65.31
+6fa44eaa-b5ea-4eaf-a29e-e5fb0fc6086c,DE,forecast_offshore_wind_generation,2026-12-12T04:30:00+01:00,2026-12-21T04:30:00+01:00,2026-12-19T03:16:49Z,ok,747,1,,45.31
+6fa44eaa-b5ea-4eaf-a29e-e5fb0fc6086c,FR,forecast_offshore_wind_generation,2026-12-12T04:30:00+01:00,2026-12-21T04:30:00+01:00,2026-12-19T03:17:19Z,ok,747,1,,43.73
+6fa44eaa-b5ea-4eaf-a29e-e5fb0fc6086c,NL,day_ahead_price,2026-12-12T04:30:00+01:00,2026-12-21T04:30:00+01:00,2026-12-19T03:16:36Z,ok,654,1,,92.05
+6fa44eaa-b5ea-4eaf-a29e-e5fb0fc6086c,PT,day_ahead_price,2026-12-12T04:30:00+01:00,2026-12-21T04:30:00+01:00,2026-12-19T03:17:04Z,ok,750,1,,84.37
+6fa44eaa-b5ea-4eaf-a29e-e5fb0fc6086c,NL,imbalance_price,2026-12-12T04:30:00+01:00,2026-12-19T04:30:00+01:00,2026-12-19T03:18:08Z,ok,1304,1,,21.65
+6fa44eaa-b5ea-4eaf-a29e-e5fb0fc6086c,DE,day_ahead_price,2026-12-12T04:30:00+01:00,2026-12-21T04:30:00+01:00,2026-12-19T03:17:34Z,error,0,0,599 Server Error: status code 599 for url: https://web-api.tp.entsoe.eu/api?documentType=A44&in_Domain=10Y1001A1001A82H&out_Domain=10Y1001A1001A82H&offset=100&contract_MarketAgreement.type=A01&classificationSequence_AttributeInstanceComponent.position=1&securityToken=<redacted>&periodStart=202612180400&periodEnd=202612220400,75.29
+6fa44eaa-b5ea-4eaf-a29e-e5fb0fc6086c,ES,day_ahead_price,2026-12-12T04:30:00+01:00,2026-12-21T04:30:00+01:00,2026-12-19T03:17:24Z,ok,750,1,,95.37
+6fa44eaa-b5ea-4eaf-a29e-e5fb0fc6086c,BE,day_ahead_price,2026-12-12T04:30:00+01:00,2026-12-21T04:30:00+01:00,2026-12-19T03:17:25Z,ok,750,1,,97.48
+6fa44eaa-b5ea-4eaf-a29e-e5fb0fc6086c,PT,imbalance_price,2026-12-12T04:30:00+01:00,2026-12-19T04:30:00+01:00,2026-12-19T03:18:29Z,ok,920,1,,36.4
+6fa44eaa-b5ea-4eaf-a29e-e5fb0fc6086c,DK2,day_ahead_price,2026-12-12T04:30:00+01:00,2026-12-21T04:30:00+01:00,2026-12-19T03:17:26Z,ok,750,1,,102.85
+6fa44eaa-b5ea-4eaf-a29e-e5fb0fc6086c,DE,imbalance_price,2026-12-12T04:30:00+01:00,2026-12-19T04:30:00+01:00,2026-12-19T03:18:50Z,ok,1334,1,,25.4
+6fa44eaa-b5ea-4eaf-a29e-e5fb0fc6086c,ES,imbalance_price,2026-12-12T04:30:00+01:00,2026-12-19T04:30:00+01:00,2026-12-19T03:19:00Z,ok,1336,1,,23.18
+6fa44eaa-b5ea-4eaf-a29e-e5fb0fc6086c,BE,imbalance_price,2026-12-12T04:30:00+01:00,2026-12-19T04:30:00+01:00,2026-12-19T03:19:03Z,ok,1338,1,,23.06
+6fa44eaa-b5ea-4eaf-a29e-e5fb0fc6086c,DK2,imbalance_price,2026-12-12T04:30:00+01:00,2026-12-19T04:30:00+01:00,2026-12-19T03:19:09Z,ok,1332,1,,33.18
+6fa44eaa-b5ea-4eaf-a29e-e5fb0fc6086c,FR,day_ahead_price,2026-12-12T04:30:00+01:00,2026-12-21T04:30:00+01:00,2026-12-19T03:18:03Z,ok,750,1,,110.77
+6fa44eaa-b5ea-4eaf-a29e-e5fb0fc6086c,FR,imbalance_price,2026-12-12T04:30:00+01:00,2026-12-19T04:30:00+01:00,2026-12-19T03:19:54Z,ok,1336,1,,34.11
