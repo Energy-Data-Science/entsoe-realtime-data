@@ -1,133 +1,133 @@
 {
   "schema_version": 1,
-  "generated_at_utc": "2026-12-22T16:32:33Z",
+  "generated_at_utc": "2026-12-22T19:07:18Z",
   "lookback_days": 90,
-  "rows": 59707,
+  "rows": 59664,
   "series": [
     {
       "zone": "BE",
       "target": "load",
       "actual_through_utc": "2026-12-22T15:00:00Z",
       "source_collection_through_utc": "2026-12-22T16:26:22Z",
-      "rows": 2159
+      "rows": 2156
     },
     {
       "zone": "BE",
       "target": "solar",
-      "actual_through_utc": "2026-12-22T15:00:00Z",
-      "source_collection_through_utc": "2026-12-22T16:26:22Z",
-      "rows": 2159
+      "actual_through_utc": "2026-12-22T17:00:00Z",
+      "source_collection_through_utc": "2026-12-22T19:00:53Z",
+      "rows": 2158
     },
     {
       "zone": "BE",
       "target": "wind_offshore",
-      "actual_through_utc": "2026-12-22T15:00:00Z",
-      "source_collection_through_utc": "2026-12-22T16:26:22Z",
-      "rows": 2159
+      "actual_through_utc": "2026-12-22T17:00:00Z",
+      "source_collection_through_utc": "2026-12-22T19:00:53Z",
+      "rows": 2158
     },
     {
       "zone": "BE",
       "target": "wind_onshore",
-      "actual_through_utc": "2026-12-22T15:00:00Z",
-      "source_collection_through_utc": "2026-12-22T16:26:22Z",
-      "rows": 2159
+      "actual_through_utc": "2026-12-22T17:00:00Z",
+      "source_collection_through_utc": "2026-12-22T19:00:53Z",
+      "rows": 2158
     },
     {
       "zone": "DE",
       "target": "load",
-      "actual_through_utc": "2026-12-22T14:00:00Z",
-      "source_collection_through_utc": "2026-12-22T16:26:22Z",
+      "actual_through_utc": "2026-12-22T17:00:00Z",
+      "source_collection_through_utc": "2026-12-22T19:00:53Z",
       "rows": 2158
     },
     {
       "zone": "DE",
       "target": "solar",
-      "actual_through_utc": "2026-12-22T15:00:00Z",
-      "source_collection_through_utc": "2026-12-22T16:26:22Z",
-      "rows": 2159
+      "actual_through_utc": "2026-12-22T17:00:00Z",
+      "source_collection_through_utc": "2026-12-22T19:00:53Z",
+      "rows": 2158
     },
     {
       "zone": "DE",
       "target": "wind_offshore",
-      "actual_through_utc": "2026-12-22T15:00:00Z",
-      "source_collection_through_utc": "2026-12-22T16:26:22Z",
+      "actual_through_utc": "2026-12-22T18:00:00Z",
+      "source_collection_through_utc": "2026-12-22T19:00:53Z",
       "rows": 2159
     },
     {
       "zone": "DE",
       "target": "wind_onshore",
-      "actual_through_utc": "2026-12-22T15:00:00Z",
-      "source_collection_through_utc": "2026-12-22T16:26:22Z",
-      "rows": 2159
+      "actual_through_utc": "2026-12-22T17:00:00Z",
+      "source_collection_through_utc": "2026-12-22T19:00:53Z",
+      "rows": 2158
     },
     {
       "zone": "DK1",
       "target": "load",
-      "actual_through_utc": "2026-12-22T14:00:00Z",
-      "source_collection_through_utc": "2026-12-22T16:26:22Z",
-      "rows": 2028
+      "actual_through_utc": "2026-12-22T17:00:00Z",
+      "source_collection_through_utc": "2026-12-22T19:00:53Z",
+      "rows": 2027
     },
     {
       "zone": "DK1",
       "target": "solar",
       "actual_through_utc": "2026-11-04T07:00:00Z",
       "source_collection_through_utc": "2026-11-11T05:31:27Z",
-      "rows": 999
+      "rows": 996
     },
     {
       "zone": "DK1",
       "target": "wind_offshore",
       "actual_through_utc": "2026-11-04T07:00:00Z",
       "source_collection_through_utc": "2026-11-11T05:31:27Z",
-      "rows": 999
+      "rows": 996
     },
     {
       "zone": "DK1",
       "target": "wind_onshore",
       "actual_through_utc": "2026-11-04T07:00:00Z",
       "source_collection_through_utc": "2026-11-11T05:31:27Z",
-      "rows": 999
+      "rows": 996
     },
     {
       "zone": "DK2",
       "target": "load",
       "actual_through_utc": "2026-12-22T14:00:00Z",
       "source_collection_through_utc": "2026-12-22T16:26:22Z",
-      "rows": 2029
+      "rows": 2026
     },
     {
       "zone": "DK2",
       "target": "solar",
       "actual_through_utc": "2026-11-04T07:00:00Z",
       "source_collection_through_utc": "2026-11-11T05:31:27Z",
-      "rows": 999
+      "rows": 996
     },
     {
       "zone": "DK2",
       "target": "wind_offshore",
       "actual_through_utc": "2026-11-04T07:00:00Z",
       "source_collection_through_utc": "2026-11-11T05:31:27Z",
-      "rows": 999
+      "rows": 996
     },
     {
       "zone": "DK2",
       "target": "wind_onshore",
       "actual_through_utc": "2026-11-04T07:00:00Z",
       "source_collection_through_utc": "2026-11-11T05:31:27Z",
-      "rows": 999
+      "rows": 996
     },
     {
       "zone": "ES",
       "target": "load",
-      "actual_through_utc": "2026-12-22T15:00:00Z",
-      "source_collection_through_utc": "2026-12-22T16:26:22Z",
+      "actual_through_utc": "2026-12-22T18:00:00Z",
+      "source_collection_through_utc": "2026-12-22T19:00:53Z",
       "rows": 2159
     },
     {
       "zone": "ES",
       "target": "solar",
-      "actual_through_utc": "2026-12-22T15:00:00Z",
-      "source_collection_through_utc": "2026-12-22T16:26:22Z",
+      "actual_through_utc": "2026-12-22T18:00:00Z",
+      "source_collection_through_utc": "2026-12-22T19:00:53Z",
       "rows": 2159
     },
     {
@@ -135,91 +135,91 @@
       "target": "wind_onshore",
       "actual_through_utc": "2026-12-22T15:00:00Z",
       "source_collection_through_utc": "2026-12-22T16:26:22Z",
-      "rows": 2159
+      "rows": 2156
     },
     {
       "zone": "FR",
       "target": "load",
-      "actual_through_utc": "2026-12-22T15:00:00Z",
-      "source_collection_through_utc": "2026-12-22T16:26:22Z",
-      "rows": 2159
+      "actual_through_utc": "2026-12-22T17:00:00Z",
+      "source_collection_through_utc": "2026-12-22T19:00:53Z",
+      "rows": 2158
     },
     {
       "zone": "FR",
       "target": "solar",
-      "actual_through_utc": "2026-12-22T15:00:00Z",
-      "source_collection_through_utc": "2026-12-22T16:26:22Z",
-      "rows": 2159
+      "actual_through_utc": "2026-12-22T17:00:00Z",
+      "source_collection_through_utc": "2026-12-22T19:00:53Z",
+      "rows": 2158
     },
     {
       "zone": "FR",
       "target": "wind_offshore",
-      "actual_through_utc": "2026-12-22T15:00:00Z",
-      "source_collection_through_utc": "2026-12-22T16:26:22Z",
-      "rows": 2159
+      "actual_through_utc": "2026-12-22T17:00:00Z",
+      "source_collection_through_utc": "2026-12-22T19:00:53Z",
+      "rows": 2158
     },
     {
       "zone": "FR",
       "target": "wind_onshore",
-      "actual_through_utc": "2026-12-22T15:00:00Z",
-      "source_collection_through_utc": "2026-12-22T16:26:22Z",
-      "rows": 2159
+      "actual_through_utc": "2026-12-22T17:00:00Z",
+      "source_collection_through_utc": "2026-12-22T19:00:53Z",
+      "rows": 2158
     },
     {
       "zone": "NL",
       "target": "load",
-      "actual_through_utc": "2026-12-22T15:00:00Z",
-      "source_collection_through_utc": "2026-12-22T16:26:22Z",
+      "actual_through_utc": "2026-12-22T18:00:00Z",
+      "source_collection_through_utc": "2026-12-22T19:00:53Z",
       "rows": 2159
     },
     {
       "zone": "NL",
       "target": "solar",
-      "actual_through_utc": "2026-12-22T15:00:00Z",
-      "source_collection_through_utc": "2026-12-22T16:26:22Z",
+      "actual_through_utc": "2026-12-22T18:00:00Z",
+      "source_collection_through_utc": "2026-12-22T19:00:53Z",
       "rows": 2159
     },
     {
       "zone": "NL",
       "target": "wind_offshore",
-      "actual_through_utc": "2026-12-22T15:00:00Z",
-      "source_collection_through_utc": "2026-12-22T16:26:22Z",
+      "actual_through_utc": "2026-12-22T18:00:00Z",
+      "source_collection_through_utc": "2026-12-22T19:00:53Z",
       "rows": 2159
     },
     {
       "zone": "NL",
       "target": "wind_onshore",
-      "actual_through_utc": "2026-12-22T15:00:00Z",
-      "source_collection_through_utc": "2026-12-22T16:26:22Z",
+      "actual_through_utc": "2026-12-22T18:00:00Z",
+      "source_collection_through_utc": "2026-12-22T19:00:53Z",
       "rows": 2159
     },
     {
       "zone": "PT",
       "target": "load",
-      "actual_through_utc": "2026-12-22T15:00:00Z",
-      "source_collection_through_utc": "2026-12-22T16:26:22Z",
-      "rows": 2159
+      "actual_through_utc": "2026-12-22T17:00:00Z",
+      "source_collection_through_utc": "2026-12-22T19:00:53Z",
+      "rows": 2158
     },
     {
       "zone": "PT",
       "target": "solar",
       "actual_through_utc": "2026-12-22T15:00:00Z",
       "source_collection_through_utc": "2026-12-22T16:26:22Z",
-      "rows": 2159
+      "rows": 2156
     },
     {
       "zone": "PT",
       "target": "wind_offshore",
-      "actual_through_utc": "2026-12-22T15:00:00Z",
-      "source_collection_through_utc": "2026-12-22T16:26:22Z",
-      "rows": 2159
+      "actual_through_utc": "2026-12-22T17:00:00Z",
+      "source_collection_through_utc": "2026-12-22T19:00:53Z",
+      "rows": 2158
     },
     {
       "zone": "PT",
       "target": "wind_onshore",
-      "actual_through_utc": "2026-12-22T15:00:00Z",
-      "source_collection_through_utc": "2026-12-22T16:26:22Z",
-      "rows": 2159
+      "actual_through_utc": "2026-12-22T17:00:00Z",
+      "source_collection_through_utc": "2026-12-22T19:00:53Z",
+      "rows": 2158
     }
   ]
 }
