@@ -1,9 +1,9 @@
 {
-  "run_id": "daba8892-be7d-4309-b0cf-18ced022047c",
+  "run_id": "0a787c0d-830c-420d-970d-700fc1d7bf79",
   "status": "run_complete",
-  "updated_at_utc": "2026-12-22T00:14:24Z",
-  "collection_time_utc": "2026-12-22T00:07:08Z",
-  "ok_items": 78,
+  "updated_at_utc": "2026-12-22T00:32:38Z",
+  "collection_time_utc": "2026-12-22T00:24:49Z",
+  "ok_items": 69,
   "warning_items": 7,
-  "error_items": 2
+  "error_items": 11
 }
