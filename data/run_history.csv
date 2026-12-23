@@ -117279,3 +117279,83 @@ ffc7312a-01aa-451f-a607-9c5f7f408f58,PT,imbalance_price,2026-12-16T21:45:00+01:0
 6c0fb158-007b-479c-9b0c-086b6577a995,PT,imbalance_price,2026-12-16T22:30:00+01:00,2026-12-23T22:30:00+01:00,2026-12-23T21:27:42Z,ok,968,1,,22.53
 6c0fb158-007b-479c-9b0c-086b6577a995,DE,day_ahead_price,2026-12-16T22:30:00+01:00,2026-12-25T22:30:00+01:00,2026-12-23T21:26:51Z,ok,678,1,,119.3
 6c0fb158-007b-479c-9b0c-086b6577a995,DE,imbalance_price,2026-12-16T22:30:00+01:00,2026-12-23T22:30:00+01:00,2026-12-23T21:28:51Z,ok,1336,1,,22.34
+0c8fc419-9ab0-4f70-8b1f-9abfe3572cfa,DK1,actual_load,2026-12-16T22:45:00+01:00,2026-12-23T22:45:00+01:00,2026-12-23T21:34:31Z,ok,128,1,,27.33
+0c8fc419-9ab0-4f70-8b1f-9abfe3572cfa,ES,actual_load,2026-12-16T22:45:00+01:00,2026-12-23T22:45:00+01:00,2026-12-23T21:34:31Z,ok,669,1,,27.91
+0c8fc419-9ab0-4f70-8b1f-9abfe3572cfa,PT,actual_load,2026-12-16T22:45:00+01:00,2026-12-23T22:45:00+01:00,2026-12-23T21:34:31Z,ok,167,1,,28.23
+0c8fc419-9ab0-4f70-8b1f-9abfe3572cfa,DK2,actual_load,2026-12-16T22:45:00+01:00,2026-12-23T22:45:00+01:00,2026-12-23T21:34:31Z,ok,128,1,,28.55
+0c8fc419-9ab0-4f70-8b1f-9abfe3572cfa,NL,actual_load,2026-12-16T22:45:00+01:00,2026-12-23T22:45:00+01:00,2026-12-23T21:34:31Z,ok,668,1,,31.29
+0c8fc419-9ab0-4f70-8b1f-9abfe3572cfa,DE,actual_load,2026-12-16T22:45:00+01:00,2026-12-23T22:45:00+01:00,2026-12-23T21:34:31Z,ok,664,1,,31.61
+0c8fc419-9ab0-4f70-8b1f-9abfe3572cfa,BE,actual_load,2026-12-16T22:45:00+01:00,2026-12-23T22:45:00+01:00,2026-12-23T21:34:31Z,ok,669,1,,31.92
+0c8fc419-9ab0-4f70-8b1f-9abfe3572cfa,FR,actual_load,2026-12-16T22:45:00+01:00,2026-12-23T22:45:00+01:00,2026-12-23T21:34:31Z,ok,668,1,,32.28
+0c8fc419-9ab0-4f70-8b1f-9abfe3572cfa,ES,forecast_load,2026-12-16T22:45:00+01:00,2026-12-25T22:45:00+01:00,2026-12-23T21:35:01Z,error,0,0,599 Server Error: status code 599 for url: https://web-api.tp.entsoe.eu/api?documentType=A65&processType=A01&outBiddingZone_Domain=10YES-REE------0&securityToken=<redacted>&periodStart=202612162200&periodEnd=202612232200,6.42
+0c8fc419-9ab0-4f70-8b1f-9abfe3572cfa,DK2,forecast_load,2026-12-16T22:45:00+01:00,2026-12-25T22:45:00+01:00,2026-12-23T21:35:02Z,error,0,0,599 Server Error: status code 599 for url: https://web-api.tp.entsoe.eu/api?documentType=A65&processType=A01&outBiddingZone_Domain=10YDK-2--------M&securityToken=<redacted>&periodStart=202612162200&periodEnd=202612232200,6.49
+0c8fc419-9ab0-4f70-8b1f-9abfe3572cfa,DE,forecast_load,2026-12-16T22:45:00+01:00,2026-12-25T22:45:00+01:00,2026-12-23T21:35:05Z,error,0,0,599 Server Error: status code 599 for url: https://web-api.tp.entsoe.eu/api?documentType=A65&processType=A01&outBiddingZone_Domain=10Y1001A1001A82H&securityToken=<redacted>&periodStart=202612162200&periodEnd=202612232200,6.23
+0c8fc419-9ab0-4f70-8b1f-9abfe3572cfa,DK2,actual_solar_generation,2026-12-16T22:45:00+01:00,2026-12-23T22:45:00+01:00,2026-12-23T21:35:09Z,error,0,0,599 Server Error: status code 599 for url: https://web-api.tp.entsoe.eu/api?documentType=A75&processType=A16&in_Domain=10YDK-2--------M&psrType=B16&securityToken=<redacted>&periodStart=202612162200&periodEnd=202612232200,5.14
+0c8fc419-9ab0-4f70-8b1f-9abfe3572cfa,ES,actual_solar_generation,2026-12-16T22:45:00+01:00,2026-12-23T22:45:00+01:00,2026-12-23T21:35:08Z,ok,669,1,,33.48
+0c8fc419-9ab0-4f70-8b1f-9abfe3572cfa,DE,actual_solar_generation,2026-12-16T22:45:00+01:00,2026-12-23T22:45:00+01:00,2026-12-23T21:35:11Z,ok,666,1,,40.67
+0c8fc419-9ab0-4f70-8b1f-9abfe3572cfa,FR,forecast_load,2026-12-16T22:45:00+01:00,2026-12-25T22:45:00+01:00,2026-12-23T21:35:06Z,ok,772,1,,53.25
+0c8fc419-9ab0-4f70-8b1f-9abfe3572cfa,BE,forecast_load,2026-12-16T22:45:00+01:00,2026-12-25T22:45:00+01:00,2026-12-23T21:35:05Z,ok,772,1,,56.36
+0c8fc419-9ab0-4f70-8b1f-9abfe3572cfa,PT,forecast_load,2026-12-16T22:45:00+01:00,2026-12-25T22:45:00+01:00,2026-12-23T21:35:02Z,ok,194,1,,65.37
+0c8fc419-9ab0-4f70-8b1f-9abfe3572cfa,DK2,forecast_solar_generation,2026-12-16T22:45:00+01:00,2026-12-25T22:45:00+01:00,2026-12-23T21:35:15Z,ok,772,1,,57.46
+0c8fc419-9ab0-4f70-8b1f-9abfe3572cfa,DK1,forecast_load,2026-12-16T22:45:00+01:00,2026-12-25T22:45:00+01:00,2026-12-23T21:35:00Z,error,0,0,599 Server Error: status code 599 for url: https://web-api.tp.entsoe.eu/api?documentType=A65&processType=A01&outBiddingZone_Domain=10YDK-1--------W&securityToken=<redacted>&periodStart=202612162200&periodEnd=202612232200,75.12
+0c8fc419-9ab0-4f70-8b1f-9abfe3572cfa,DK1,actual_solar_generation,2026-12-16T22:45:00+01:00,2026-12-23T22:45:00+01:00,2026-12-23T21:36:16Z,error,0,0,599 Server Error: status code 599 for url: https://web-api.tp.entsoe.eu/api?documentType=A75&processType=A16&in_Domain=10YDK-1--------W&psrType=B16&securityToken=<redacted>&periodStart=202612162200&periodEnd=202612232200,5.15
+0c8fc419-9ab0-4f70-8b1f-9abfe3572cfa,FR,actual_solar_generation,2026-12-16T22:45:00+01:00,2026-12-23T22:45:00+01:00,2026-12-23T21:35:59Z,ok,668,1,,26.13
+0c8fc419-9ab0-4f70-8b1f-9abfe3572cfa,DK1,forecast_solar_generation,2026-12-16T22:45:00+01:00,2026-12-25T22:45:00+01:00,2026-12-23T21:36:22Z,error,0,0,599 Server Error: status code 599 for url: https://web-api.tp.entsoe.eu/api?documentType=A69&processType=A01&in_Domain=10YDK-1--------W&psrType=B16&securityToken=<redacted>&periodStart=202612162200&periodEnd=202612232200,5.14
+0c8fc419-9ab0-4f70-8b1f-9abfe3572cfa,BE,actual_solar_generation,2026-12-16T22:45:00+01:00,2026-12-23T22:45:00+01:00,2026-12-23T21:36:02Z,ok,167,1,,28.98
+0c8fc419-9ab0-4f70-8b1f-9abfe3572cfa,PT,actual_solar_generation,2026-12-16T22:45:00+01:00,2026-12-23T22:45:00+01:00,2026-12-23T21:36:07Z,ok,167,1,,28.24
+0c8fc419-9ab0-4f70-8b1f-9abfe3572cfa,BE,forecast_solar_generation,2026-12-16T22:45:00+01:00,2026-12-25T22:45:00+01:00,2026-12-23T21:36:31Z,error,0,0,599 Server Error: status code 599 for url: https://web-api.tp.entsoe.eu/api?documentType=A69&processType=A01&in_Domain=10YBE----------2&psrType=B16&securityToken=<redacted>&periodStart=202612162200&periodEnd=202612232200,5.15
+0c8fc419-9ab0-4f70-8b1f-9abfe3572cfa,DK2,actual_onshore_wind_generation,2026-12-16T22:45:00+01:00,2026-12-23T22:45:00+01:00,2026-12-23T21:36:13Z,warning,0,0,No records fetched; no snapshot file was written.,26.76
+0c8fc419-9ab0-4f70-8b1f-9abfe3572cfa,PT,forecast_solar_generation,2026-12-16T22:45:00+01:00,2026-12-25T22:45:00+01:00,2026-12-23T21:36:36Z,error,0,0,599 Server Error: status code 599 for url: https://web-api.tp.entsoe.eu/api?documentType=A69&processType=A01&in_Domain=10YPT-REN------W&psrType=B16&securityToken=<redacted>&periodStart=202612162200&periodEnd=202612232200,5.13
+0c8fc419-9ab0-4f70-8b1f-9abfe3572cfa,ES,forecast_solar_generation,2026-12-16T22:45:00+01:00,2026-12-25T22:45:00+01:00,2026-12-23T21:35:42Z,ok,772,1,,66.49
+0c8fc419-9ab0-4f70-8b1f-9abfe3572cfa,DE,forecast_solar_generation,2026-12-16T22:45:00+01:00,2026-12-25T22:45:00+01:00,2026-12-23T21:35:52Z,ok,772,1,,59.43
+0c8fc419-9ab0-4f70-8b1f-9abfe3572cfa,BE,actual_onshore_wind_generation,2026-12-16T22:45:00+01:00,2026-12-23T22:45:00+01:00,2026-12-23T21:36:37Z,ok,167,1,,24.48
+0c8fc419-9ab0-4f70-8b1f-9abfe3572cfa,NL,forecast_load,2026-12-16T22:45:00+01:00,2026-12-25T22:45:00+01:00,2026-12-23T21:35:04Z,ok,772,1,,121.02
+0c8fc419-9ab0-4f70-8b1f-9abfe3572cfa,DK1,actual_onshore_wind_generation,2026-12-16T22:45:00+01:00,2026-12-23T22:45:00+01:00,2026-12-23T21:36:27Z,warning,0,0,No records fetched; no snapshot file was written.,39.22
+0c8fc419-9ab0-4f70-8b1f-9abfe3572cfa,PT,actual_onshore_wind_generation,2026-12-16T22:45:00+01:00,2026-12-23T22:45:00+01:00,2026-12-23T21:36:42Z,ok,167,1,,25.56
+0c8fc419-9ab0-4f70-8b1f-9abfe3572cfa,ES,actual_onshore_wind_generation,2026-12-16T22:45:00+01:00,2026-12-23T22:45:00+01:00,2026-12-23T21:36:49Z,ok,669,1,,21.16
+0c8fc419-9ab0-4f70-8b1f-9abfe3572cfa,DE,actual_onshore_wind_generation,2026-12-16T22:45:00+01:00,2026-12-23T22:45:00+01:00,2026-12-23T21:36:52Z,ok,666,1,,21.68
+0c8fc419-9ab0-4f70-8b1f-9abfe3572cfa,FR,forecast_solar_generation,2026-12-16T22:45:00+01:00,2026-12-25T22:45:00+01:00,2026-12-23T21:36:26Z,ok,772,1,,54.12
+0c8fc419-9ab0-4f70-8b1f-9abfe3572cfa,NL,actual_solar_generation,2026-12-16T22:45:00+01:00,2026-12-23T22:45:00+01:00,2026-12-23T21:37:05Z,ok,1336,1,,22.42
+0c8fc419-9ab0-4f70-8b1f-9abfe3572cfa,DK2,forecast_onshore_wind_generation,2026-12-16T22:45:00+01:00,2026-12-25T22:45:00+01:00,2026-12-23T21:36:40Z,ok,772,1,,52.41
+0c8fc419-9ab0-4f70-8b1f-9abfe3572cfa,DK1,forecast_onshore_wind_generation,2026-12-16T22:45:00+01:00,2026-12-25T22:45:00+01:00,2026-12-23T21:37:07Z,error,0,0,599 Server Error: status code 599 for url: https://web-api.tp.entsoe.eu/api?documentType=A69&processType=A01&in_Domain=10YDK-1--------W&psrType=B19&securityToken=<redacted>&periodStart=202612232200&periodEnd=202612252200,26.35
+0c8fc419-9ab0-4f70-8b1f-9abfe3572cfa,BE,forecast_onshore_wind_generation,2026-12-16T22:45:00+01:00,2026-12-25T22:45:00+01:00,2026-12-23T21:37:02Z,ok,193,1,,42.19
+0c8fc419-9ab0-4f70-8b1f-9abfe3572cfa,FR,actual_onshore_wind_generation,2026-12-16T22:45:00+01:00,2026-12-23T22:45:00+01:00,2026-12-23T21:37:21Z,ok,668,1,,27.14
+0c8fc419-9ab0-4f70-8b1f-9abfe3572cfa,DK1,actual_offshore_wind_generation,2026-12-16T22:45:00+01:00,2026-12-23T22:45:00+01:00,2026-12-23T21:37:34Z,warning,0,0,No records fetched; no snapshot file was written.,20.23
+0c8fc419-9ab0-4f70-8b1f-9abfe3572cfa,DK2,actual_offshore_wind_generation,2026-12-16T22:45:00+01:00,2026-12-23T22:45:00+01:00,2026-12-23T21:37:33Z,warning,0,0,No records fetched; no snapshot file was written.,23.69
+0c8fc419-9ab0-4f70-8b1f-9abfe3572cfa,DE,forecast_onshore_wind_generation,2026-12-16T22:45:00+01:00,2026-12-25T22:45:00+01:00,2026-12-23T21:37:15Z,ok,772,1,,44.73
+0c8fc419-9ab0-4f70-8b1f-9abfe3572cfa,BE,actual_offshore_wind_generation,2026-12-16T22:45:00+01:00,2026-12-23T22:45:00+01:00,2026-12-23T21:37:45Z,ok,168,1,,21.92
+0c8fc419-9ab0-4f70-8b1f-9abfe3572cfa,ES,forecast_onshore_wind_generation,2026-12-16T22:45:00+01:00,2026-12-25T22:45:00+01:00,2026-12-23T21:37:11Z,ok,772,1,,62.99
+0c8fc419-9ab0-4f70-8b1f-9abfe3572cfa,PT,forecast_onshore_wind_generation,2026-12-16T22:45:00+01:00,2026-12-25T22:45:00+01:00,2026-12-23T21:37:08Z,ok,169,1,,66.63
+0c8fc419-9ab0-4f70-8b1f-9abfe3572cfa,DE,actual_offshore_wind_generation,2026-12-16T22:45:00+01:00,2026-12-23T22:45:00+01:00,2026-12-23T21:38:00Z,ok,668,1,,19.59
+0c8fc419-9ab0-4f70-8b1f-9abfe3572cfa,NL,forecast_solar_generation,2026-12-16T22:45:00+01:00,2026-12-25T22:45:00+01:00,2026-12-23T21:37:28Z,ok,676,1,,51.9
+0c8fc419-9ab0-4f70-8b1f-9abfe3572cfa,FR,forecast_onshore_wind_generation,2026-12-16T22:45:00+01:00,2026-12-25T22:45:00+01:00,2026-12-23T21:37:48Z,ok,772,1,,41.64
+0c8fc419-9ab0-4f70-8b1f-9abfe3572cfa,ES,actual_offshore_wind_generation,2026-12-16T22:45:00+01:00,2026-12-23T22:45:00+01:00,2026-12-23T21:38:14Z,ok,669,1,,19.21
+0c8fc419-9ab0-4f70-8b1f-9abfe3572cfa,DK2,forecast_offshore_wind_generation,2026-12-16T22:45:00+01:00,2026-12-25T22:45:00+01:00,2026-12-23T21:37:57Z,ok,772,1,,38.65
+0c8fc419-9ab0-4f70-8b1f-9abfe3572cfa,DK1,forecast_offshore_wind_generation,2026-12-16T22:45:00+01:00,2026-12-25T22:45:00+01:00,2026-12-23T21:37:55Z,ok,772,1,,45.9
+0c8fc419-9ab0-4f70-8b1f-9abfe3572cfa,FR,actual_offshore_wind_generation,2026-12-16T22:45:00+01:00,2026-12-23T22:45:00+01:00,2026-12-23T21:38:30Z,ok,668,1,,20.17
+0c8fc419-9ab0-4f70-8b1f-9abfe3572cfa,PT,actual_offshore_wind_generation,2026-12-16T22:45:00+01:00,2026-12-23T22:45:00+01:00,2026-12-23T21:38:15Z,ok,167,1,,36.27
+0c8fc419-9ab0-4f70-8b1f-9abfe3572cfa,NL,actual_onshore_wind_generation,2026-12-16T22:45:00+01:00,2026-12-23T22:45:00+01:00,2026-12-23T21:38:21Z,ok,1336,1,,34.56
+0c8fc419-9ab0-4f70-8b1f-9abfe3572cfa,PT,forecast_offshore_wind_generation,2026-12-16T22:45:00+01:00,2026-12-25T22:45:00+01:00,2026-12-23T21:38:52Z,error,0,0,599 Server Error: status code 599 for url: https://web-api.tp.entsoe.eu/api?documentType=A69&processType=A01&in_Domain=10YPT-REN------W&psrType=B18&securityToken=<redacted>&periodStart=202612162200&periodEnd=202612232200,5.2
+0c8fc419-9ab0-4f70-8b1f-9abfe3572cfa,DE,forecast_offshore_wind_generation,2026-12-16T22:45:00+01:00,2026-12-25T22:45:00+01:00,2026-12-23T21:38:20Z,ok,772,1,,42.14
+0c8fc419-9ab0-4f70-8b1f-9abfe3572cfa,DK1,day_ahead_price,2026-12-16T22:45:00+01:00,2026-12-25T22:45:00+01:00,2026-12-23T21:38:41Z,error,0,0,599 Server Error: status code 599 for url: https://web-api.tp.entsoe.eu/api?documentType=A44&in_Domain=10YDK-1--------W&out_Domain=10YDK-1--------W&offset=100&contract_MarketAgreement.type=A01&securityToken=<redacted>&periodStart=202612152200&periodEnd=202612242200,21.79
+0c8fc419-9ab0-4f70-8b1f-9abfe3572cfa,DE,day_ahead_price,2026-12-16T22:45:00+01:00,2026-12-25T22:45:00+01:00,2026-12-23T21:39:03Z,error,0,0,599 Server Error: status code 599 for url: https://web-api.tp.entsoe.eu/api?documentType=A44&in_Domain=10Y1001A1001A82H&out_Domain=10Y1001A1001A82H&offset=0&contract_MarketAgreement.type=A01&classificationSequence_AttributeInstanceComponent.position=1&securityToken=<redacted>&periodStart=202612152200&periodEnd=202612242200,5.13
+0c8fc419-9ab0-4f70-8b1f-9abfe3572cfa,DK1,imbalance_price,2026-12-16T22:45:00+01:00,2026-12-23T22:45:00+01:00,2026-12-23T21:39:04Z,error,0,0,599 Server Error: status code 599 for url: https://web-api.tp.entsoe.eu/api?documentType=A85&controlArea_Domain=10YDK-1--------W&securityToken=<redacted>&periodStart=202612162200&periodEnd=202612232200,5.18
+0c8fc419-9ab0-4f70-8b1f-9abfe3572cfa,ES,forecast_offshore_wind_generation,2026-12-16T22:45:00+01:00,2026-12-25T22:45:00+01:00,2026-12-23T21:38:34Z,warning,0,0,No records fetched; no snapshot file was written.,37.59
+0c8fc419-9ab0-4f70-8b1f-9abfe3572cfa,BE,forecast_offshore_wind_generation,2026-12-16T22:45:00+01:00,2026-12-25T22:45:00+01:00,2026-12-23T21:38:07Z,ok,193,1,,69.42
+0c8fc419-9ab0-4f70-8b1f-9abfe3572cfa,DE,imbalance_price,2026-12-16T22:45:00+01:00,2026-12-23T22:45:00+01:00,2026-12-23T21:39:08Z,ok,1338,1,,19.58
+0c8fc419-9ab0-4f70-8b1f-9abfe3572cfa,FR,forecast_offshore_wind_generation,2026-12-16T22:45:00+01:00,2026-12-25T22:45:00+01:00,2026-12-23T21:38:51Z,ok,772,1,,54.04
+0c8fc419-9ab0-4f70-8b1f-9abfe3572cfa,NL,forecast_onshore_wind_generation,2026-12-16T22:45:00+01:00,2026-12-25T22:45:00+01:00,2026-12-23T21:38:56Z,ok,676,1,,51.22
+0c8fc419-9ab0-4f70-8b1f-9abfe3572cfa,NL,actual_offshore_wind_generation,2026-12-16T22:45:00+01:00,2026-12-23T22:45:00+01:00,2026-12-23T21:39:48Z,ok,1336,1,,17.52
+0c8fc419-9ab0-4f70-8b1f-9abfe3572cfa,PT,day_ahead_price,2026-12-16T22:45:00+01:00,2026-12-25T22:45:00+01:00,2026-12-23T21:38:58Z,ok,773,1,,100.33
+0c8fc419-9ab0-4f70-8b1f-9abfe3572cfa,ES,day_ahead_price,2026-12-16T22:45:00+01:00,2026-12-25T22:45:00+01:00,2026-12-23T21:39:12Z,ok,773,1,,95.16
+0c8fc419-9ab0-4f70-8b1f-9abfe3572cfa,BE,day_ahead_price,2026-12-16T22:45:00+01:00,2026-12-25T22:45:00+01:00,2026-12-23T21:39:17Z,ok,773,1,,93.99
+0c8fc419-9ab0-4f70-8b1f-9abfe3572cfa,NL,forecast_offshore_wind_generation,2026-12-16T22:45:00+01:00,2026-12-25T22:45:00+01:00,2026-12-23T21:40:06Z,ok,676,1,,49.52
+0c8fc419-9ab0-4f70-8b1f-9abfe3572cfa,PT,imbalance_price,2026-12-16T22:45:00+01:00,2026-12-23T22:45:00+01:00,2026-12-23T21:40:38Z,ok,968,1,,20.74
+0c8fc419-9ab0-4f70-8b1f-9abfe3572cfa,FR,day_ahead_price,2026-12-16T22:45:00+01:00,2026-12-25T22:45:00+01:00,2026-12-23T21:39:46Z,ok,773,1,,82.68
+0c8fc419-9ab0-4f70-8b1f-9abfe3572cfa,ES,imbalance_price,2026-12-16T22:45:00+01:00,2026-12-23T22:45:00+01:00,2026-12-23T21:40:48Z,ok,1338,1,,20.95
+0c8fc419-9ab0-4f70-8b1f-9abfe3572cfa,DK2,day_ahead_price,2026-12-16T22:45:00+01:00,2026-12-25T22:45:00+01:00,2026-12-23T21:38:36Z,ok,773,1,,154.68
+0c8fc419-9ab0-4f70-8b1f-9abfe3572cfa,BE,imbalance_price,2026-12-16T22:45:00+01:00,2026-12-23T22:45:00+01:00,2026-12-23T21:40:52Z,ok,1340,1,,23.97
+0c8fc419-9ab0-4f70-8b1f-9abfe3572cfa,FR,imbalance_price,2026-12-16T22:45:00+01:00,2026-12-23T22:45:00+01:00,2026-12-23T21:41:09Z,ok,1340,1,,22.62
+0c8fc419-9ab0-4f70-8b1f-9abfe3572cfa,DK2,imbalance_price,2026-12-16T22:45:00+01:00,2026-12-23T22:45:00+01:00,2026-12-23T21:41:11Z,ok,1336,1,,22.47
+0c8fc419-9ab0-4f70-8b1f-9abfe3572cfa,NL,day_ahead_price,2026-12-16T22:45:00+01:00,2026-12-25T22:45:00+01:00,2026-12-23T21:40:56Z,ok,677,1,,98.6
+0c8fc419-9ab0-4f70-8b1f-9abfe3572cfa,NL,imbalance_price,2026-12-16T22:45:00+01:00,2026-12-23T22:45:00+01:00,2026-12-23T21:42:35Z,ok,1160,1,,34.4
