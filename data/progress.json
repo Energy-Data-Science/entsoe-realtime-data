@@ -1,9 +1,9 @@
 {
-  "run_id": "f2b78e2e-0fa0-4109-ba83-a6471faf176e",
+  "run_id": "d0f9f1e5-6fad-40e8-8544-d41eb32649fa",
   "status": "run_complete",
-  "updated_at_utc": "2026-12-24T01:11:33Z",
-  "collection_time_utc": "2026-12-24T01:03:39Z",
-  "ok_items": 67,
-  "warning_items": 7,
-  "error_items": 13
+  "updated_at_utc": "2026-12-24T01:29:16Z",
+  "collection_time_utc": "2026-12-24T01:20:47Z",
+  "ok_items": 65,
+  "warning_items": 6,
+  "error_items": 15
 }
