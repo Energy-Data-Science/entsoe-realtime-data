@@ -1,9 +1,9 @@
 {
-  "run_id": "fba610ae-75fa-41f2-bb1c-455841498e93",
+  "run_id": "0e0a570c-f005-45ae-aa2d-dd3f29298370",
   "status": "run_complete",
-  "updated_at_utc": "2026-12-25T00:16:03Z",
-  "collection_time_utc": "2026-12-25T00:09:03Z",
-  "ok_items": 75,
-  "warning_items": 7,
-  "error_items": 5
+  "updated_at_utc": "2026-12-25T00:34:11Z",
+  "collection_time_utc": "2026-12-25T00:26:23Z",
+  "ok_items": 67,
+  "warning_items": 6,
+  "error_items": 13
 }
